@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+        "moduleResolution": "node",
+        "module": "commonjs",
+        "target": "es2019",
+        "lib": [
+            "es2019",
+            "dom"
+        ],
+        "types": [
+            "node",
+            "webdriverio",
+            "@wdio/mocha-framework"
+        ],
+        "noImplicitAny": true,
+        "esModuleInterop": true,
+        "resolveJsonModule": true
+    },
+    "include": [
+        "test/**/*.ts",
+        "wdio.conf.ts"
+    ]
+}
